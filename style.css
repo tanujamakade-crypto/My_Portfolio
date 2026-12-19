@@ -1,0 +1,50 @@
+
+/* Whole Website */
+body {
+    background-color: #eaf2f8;
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    color: darkblue;
+    font-size: 35px;
+}
+}
+
+/* Other Headings */
+h2 {
+    color: purple;
+}
+
+/* Paragraph */
+p {
+    color: black;
+    font-size: 18px;
+}
+
+/* Skills */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Projects */
+h3 {
+    color: darkgreen;
+}
+
+/* LinkedIn Link */
+a {
+    color: blue;
+    font-size: 18px;
+}
+
+/* Footer नाही, साधं Design */
